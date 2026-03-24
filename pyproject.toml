@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "kanji-analytics"
+version = "0.1.0"
+description = "SNS analytics CLI tool for Kanji Hacks"
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.1",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+kanji-analytics = "src.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["src*"]

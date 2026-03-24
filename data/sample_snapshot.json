@@ -1,0 +1,44 @@
+{
+  "period": "7d",
+  "overview": {
+    "views": 1300,
+    "views_change_pct": 2826.7,
+    "profile_views": 7,
+    "likes": 68,
+    "comments": 3,
+    "shares": 2,
+    "followers": 0,
+    "followers_change": 0
+  },
+  "traffic_sources": {
+    "fyp": 96.1,
+    "profile": 2.1,
+    "search": 1.7
+  },
+  "search_queries": [
+    {"query": "japanese symbol for beginner", "pct": 26.9},
+    {"query": "unit 3 year 12 japanese kanji", "pct": 11.5},
+    {"query": "3000 years later", "pct": 7.7}
+  ],
+  "posts": [
+    {
+      "id": "tiktok_001",
+      "posted_at": "2026-03-17T12:00:00",
+      "title": "Kanji That Draw Themselves - 木 & 本",
+      "kanji_theme": ["木", "本"],
+      "views": 1300,
+      "likes": 68,
+      "comments": 3,
+      "shares": 2,
+      "saves": 0,
+      "avg_watch_time_sec": null,
+      "completion_rate_pct": null
+    }
+  ],
+  "audience": {
+    "countries": {},
+    "age_groups": {},
+    "gender": {},
+    "active_hours": {}
+  }
+}
